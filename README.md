@@ -4,9 +4,13 @@
 
 Every Finder folder on your Mac in **List view, grouped by Kind, sorted by Name**, set up once and kept that way with no further action.
 
-![Before: icon view, no grouping](docs/before.png)
+**Before:** icon view, no grouping
 
-![After: List view, grouped by Kind, sorted by Name](docs/after.png)
+![Finder window in icon view, files not grouped](docs/before.png)
+
+**After:** List view, grouped by Kind, sorted by Name
+
+![Finder window in List view, grouped by Kind, sorted by Name](docs/after.png)
 
 ## Install (once)
 
