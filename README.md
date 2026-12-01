@@ -4,6 +4,14 @@
 
 Every Finder folder on your Mac in **List view, grouped by Kind, sorted by Name**, set up once and kept that way with no further action.
 
+**Before:** icon view, no grouping
+
+![Finder window in icon view, files not grouped](docs/finder-before.png)
+
+**After:** List view, grouped by Kind, sorted by Name
+
+![Finder window in List view, grouped by Kind, sorted by Name](docs/finder-after.png)
+
 ## Install (once)
 
 ```sh
@@ -40,6 +48,7 @@ So the only per-folder work is writing `GRP0 = Kind` for folders that do not hav
 | `make_targets.sh` | Folder list: everything visible under `$HOME` except `~/Library`, plus `~/Library/CloudStorage/*`, iCloud Drive, `/Applications` (`FV_EXTRA_ROOTS` / `FV_TARGETS` to override) |
 | `bulk_group_stamp.py` | Writes `GRP0 = Kind` (and fixes a saved non-list view / non-Name sort); stores that already comply are not rewritten; `--check` only counts |
 | `launcher.swift` | The job's executable (`FinderViewFix.app`), the thing Full Disk Access is granted to |
+| `docs/make_demo.sh` | Regenerates `docs/finder-before.png` and `docs/finder-after.png` from a throwaway demo folder (restores your Finder sidebar/path bar/preview settings afterwards) |
 
 **Why not a global default plus deleting `.DS_Store` files:** grouping has no global default, so deleting records only ungroups folders. The old wipe step (`find ~ -name .DS_Store -delete`) was removed: it also destroyed icon layouts and your own per-folder choices, and reached into synced cloud folders.
 
