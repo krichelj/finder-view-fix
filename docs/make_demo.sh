@@ -1,5 +1,5 @@
 #!/bin/bash
-# Regenerates docs/before.png and docs/after.png: the same folder in Finder
+# Regenerates docs/finder-before.png and docs/finder-after.png: the same folder in Finder
 # before (icon view, no grouping) and after (list view, grouped by Kind,
 # sorted by Name).
 # Uses a throwaway demo folder in a hidden directory (the hourly job skips
@@ -58,4 +58,4 @@ shot() {  # $1 = output png
 records before; shot "$W/before.png"
 records after;  shot "$W/after.png"
 uv run --quiet --with pillow python docs/compose_demo.py "$W/before.png" "$W/after.png" docs
-echo "wrote docs/before.png docs/after.png"
+echo "wrote docs/finder-before.png docs/finder-after.png"
